@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
+| [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -28,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
