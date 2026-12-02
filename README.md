@@ -14,10 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
+| [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 ## Two Pointers
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
+| [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
 ## Dynamic Programming
 |  |
@@ -43,4 +45,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
+## Math
+|  |
+| ------- |
+| [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 <!---LeetCode Topics End-->
