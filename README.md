@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -49,4 +50,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
+## Sorting
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
