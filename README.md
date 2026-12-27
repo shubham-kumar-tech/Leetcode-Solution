@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 | [3477-fruits-into-baskets-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0069-sqrtx) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 ## Sorting
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
