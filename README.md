@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0796-rotate-string) |
 ## Greedy
 |  |
 | ------- |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
