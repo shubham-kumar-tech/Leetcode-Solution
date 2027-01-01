@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
+| [0349-intersection-of-two-arrays](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0704-binary-search) |
 | [3477-fruits-into-baskets-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
+| [0349-intersection-of-two-arrays](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
 ## Dynamic Programming
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -95,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0771-jewels-and-stones](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1748-sum-of-unique-elements) |
