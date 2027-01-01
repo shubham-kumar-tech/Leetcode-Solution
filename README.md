@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0680-valid-palindrome-ii) |
+| [0771-jewels-and-stones](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0796-rotate-string) |
 ## Greedy
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0771-jewels-and-stones](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
