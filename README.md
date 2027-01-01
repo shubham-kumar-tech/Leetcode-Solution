@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
 | [0771-jewels-and-stones](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
