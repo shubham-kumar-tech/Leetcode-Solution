@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1748-sum-of-unique-elements](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1748-sum-of-unique-elements) |
 | [3477-fruits-into-baskets-ii](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -96,10 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0217-contains-duplicate) |
 | [0771-jewels-and-stones](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1748-sum-of-unique-elements](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1748-sum-of-unique-elements) |
 ## Counting Sort
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1748-sum-of-unique-elements](https://github.com/shubham-kumar-tech/Leetcode-Solution/tree/master/1748-sum-of-unique-elements) |
 ## Newton's Method
 |  |
 | ------- |
